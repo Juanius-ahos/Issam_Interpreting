@@ -18,6 +18,18 @@ top of index.html (canonical, og:url, og:image, twitter:image and the structured
 robots.txt and sitemap.xml. If the domain ever changes, replace https://askissam.com
 everywhere it appears in those three files.
 
+HOSTING
+The site is served by GitHub Pages from the main branch of the GitHub repository. CNAME holds
+the domain (askissam.com); .nojekyll tells GitHub to serve the files exactly as they are.
+vercel.json is only read by Vercel and does nothing on GitHub Pages.
+
+SERVICE PAGES
+company-setup.html, pro-visas.html, translation.html, interpreting.html, lawyers.html and
+property.html are generated from index.html, so they always carry its exact design. Do not
+edit them by hand. After any change to index.html, run:
+    python _build/make_service_pages.py
+Each page's words (headline, FAQ, photo) live at the top of that script.
+
 SEO / GEO / AEO
 index.html carries a canonical link, a robots directive, Open Graph and Twitter cards, and a
 JSON-LD knowledge graph (ProfessionalService, Person, WebSite, WebPage and the six services)

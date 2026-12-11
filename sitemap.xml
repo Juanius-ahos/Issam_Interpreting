@@ -1,14 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://askissam.com/</loc>
     <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://askissam.com/assets/share-card.jpg</image:loc>
       <image:title>Issam Albalushi: business in the Gulf, in your language</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://askissam.com/company-setup</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://askissam.com/assets/sv-business-bay.webp</image:loc>
+      <image:title>Company setup in Dubai and the GCC</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://askissam.com/pro-visas</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://askissam.com/assets/sv-airport.webp</image:loc>
+      <image:title>PRO services and visas in Dubai</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://askissam.com/translation</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://askissam.com/assets/sv-museum-future.webp</image:loc>
+      <image:title>Certified translation in Dubai</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://askissam.com/interpreting</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://askissam.com/assets/sv-future-forum.webp</image:loc>
+      <image:title>Interpreting in Dubai</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://askissam.com/lawyers</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://askissam.com/assets/sv-emirates-towers.webp</image:loc>
+      <image:title>Lawyers in Dubai, with an interpreter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://askissam.com/property</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://askissam.com/assets/sv-marina.webp</image:loc>
+      <image:title>Property in Dubai, explained in your language</image:title>
     </image:image>
   </url>
 </urlset>

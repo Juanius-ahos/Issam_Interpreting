@@ -3,6 +3,7 @@
 
 User-agent: *
 Allow: /
+Disallow: /_build/
 
 # Answer / generative engines are explicitly welcome (GEO/AEO).
 User-agent: GPTBot
