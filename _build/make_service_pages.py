@@ -300,6 +300,8 @@ def build(src, s):
     d = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + e(s["desc"]) + m.group(2), d, count=1)
     d = swap(d, '<link rel="canonical" href="https://askissam.com/">', f'<link rel="canonical" href="{url}">', "canonical")
     d = swap(d, '<meta property="og:url" content="https://askissam.com/">', f'<meta property="og:url" content="{url}">', "og:url")
+    # the home page's language twins (/ and /ar) are not this page's: a service page has no Arabic copy yet
+    d = swap(d, '<link rel="alternate" hreflang="en" href="https://askissam.com/">\n<link rel="alternate" hreflang="ar" href="https://askissam.com/ar">\n<link rel="alternate" hreflang="x-default" href="https://askissam.com/">\n', "", "hreflang")
     for prop in ("og:title", "og:image:alt"):
         d = re.sub(rf'(<meta property="{prop}" content=")[^"]*(")', lambda m: m.group(1) + e(s["title"]) + m.group(2), d, count=1)
     d = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda m: m.group(1) + e(s["desc"]) + m.group(2), d, count=1)

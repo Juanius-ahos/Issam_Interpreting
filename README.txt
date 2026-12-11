@@ -30,6 +30,13 @@ edit them by hand. After any change to index.html, run:
     python _build/make_service_pages.py
 Each page's words (headline, FAQ, photo) live at the top of that script.
 
+ARABIC PAGE
+ar.html (askissam.com/ar) is also generated from index.html, mirrored right to left, with every
+word in Arabic. Do not edit it by hand. After any change to index.html, also run:
+    python _build/make_arabic.py
+If a change to index.html alters text the script replaces, it stops and names the line to update.
+The Arabic text should be read by Issam before it is shared widely.
+
 SEO / GEO / AEO
 index.html carries a canonical link, a robots directive, Open Graph and Twitter cards, and a
 JSON-LD knowledge graph (ProfessionalService, Person, WebSite, WebPage and the six services)
