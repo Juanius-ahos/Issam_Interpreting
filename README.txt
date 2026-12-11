@@ -12,11 +12,18 @@ Cloudflare Pages, or an ordinary web server). index.html is the home page.
 On Vercel: create a new project from this folder. vercel.json only tells it to cache the fonts.
 Search engines are allowed to list this copy.
 
-WHEN IT HAS ITS OWN DOMAIN
-Open index.html in a text editor and replace
-    https://premium-interpreter-preview.vercel.app
-with the new address. It appears twice, near the top (og:url and og:image). Those two lines
-decide the picture WhatsApp and other apps show when the link is shared.
+DOMAIN
+The site is set up for its own domain, https://askissam.com. That address appears near the
+top of index.html (canonical, og:url, og:image, twitter:image and the structured data) and in
+robots.txt and sitemap.xml. If the domain ever changes, replace https://askissam.com
+everywhere it appears in those three files.
+
+SEO / GEO / AEO
+index.html carries a canonical link, a robots directive, Open Graph and Twitter cards, and a
+JSON-LD knowledge graph (ProfessionalService, Person, WebSite, WebPage and the six services)
+that search engines and AI answer engines read. robots.txt welcomes the AI crawlers by name and
+points to sitemap.xml. After the site is live, submit https://askissam.com/sitemap.xml in
+Google Search Console and Bing Webmaster Tools.
 
 NOT INCLUDED
 The menu links "Press" and "العربية" (Arabic) are placeholders: there is no Press section
