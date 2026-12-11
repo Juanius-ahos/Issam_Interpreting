@@ -363,6 +363,7 @@
   .chip .fill { position: absolute; inset: 0; background: var(--chip-fill); transform: scaleX(0); transform-origin: 0 50%; }
   .chip .pip { position: relative; width: calc(6 * var(--u)); height: calc(6 * var(--u)); border-radius: 50%; background: var(--text); opacity: .45; }
   .chip .lbl { position: relative; }
+  a.chip:hover .pip { opacity: 1; background: var(--sun); }
 
   /* ---------- Him ---------- */
   .him { position: absolute; z-index: 3; transform-origin: 50% 100%; left: 50%; bottom: 0; height: min(86vh, calc(800 * var(--u))); filter: drop-shadow(0 calc(30 * var(--u)) calc(60 * var(--u)) var(--him-shadow)); will-change: transform; }
@@ -520,11 +521,11 @@
   .ft-compose input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; color: var(--ink); font: 500 max(11px, calc(30 * var(--u)))/1.2 var(--body); caret-color: var(--sun); }
   .ft-compose input[lang="ar"] { font-family: "Kufam", var(--body); }
   .ft-go { flex: none; height: calc(72 * var(--u)); padding: 0 calc(30 * var(--u)) 0 calc(24 * var(--u)); border: 0; cursor: pointer; font: 600 max(11px, calc(17 * var(--u)))/1 var(--body); background: var(--sun); color: var(--on-accent); box-shadow: 0 calc(14 * var(--u)) calc(40 * var(--u)) rgba(var(--glow),.35); }
-  .ft-grid { position: relative; z-index: 1; margin-top: auto; padding-top: calc(44 * var(--u)); display: grid; grid-template-columns: 1.25fr 1.25fr 1fr; gap: calc(32 * var(--u)); }
+  .ft-grid { position: relative; z-index: 1; margin-top: auto; padding-top: calc(44 * var(--u)); display: grid; grid-template-columns: 1.4fr 1.1fr 1fr 1fr; gap: calc(32 * var(--u)); }
   .ft-col h3 { margin-bottom: calc(10 * var(--u)); font-size: max(11px, calc(11.5 * var(--u))); letter-spacing: .2em; font-weight: 700; text-transform: uppercase; color: var(--sub); }
   .ft-col a { display: block; width: fit-content; padding: calc(5 * var(--u)) 0; font-family: var(--display); font-weight: 800; font-size: max(11px, calc(22 * var(--u))); line-height: 1.15; }
   .ft-col a small { display: block; margin-bottom: 1px; font-family: var(--body); font-weight: 600; font-size: max(11px, calc(12.5 * var(--u))); color: var(--sub); }
-  .ft-col.pages a { text-transform: uppercase; letter-spacing: .02em; }
+  .ft-col.pages a, .ft-col.svcs a { text-transform: uppercase; letter-spacing: .02em; }
   .ft-base { position: relative; z-index: 1; margin-top: calc(30 * var(--u)); padding-top: calc(16 * var(--u)); border-top: 1px solid rgba(255,253,249,.14); display: flex; align-items: baseline; justify-content: space-between; gap: calc(32 * var(--u));
     font-size: max(11px, calc(12 * var(--u))); line-height: 1.5; color: rgba(255,253,249,.52); }
   .ft-base p a { text-decoration: underline; text-underline-offset: 2px; }
@@ -870,6 +871,8 @@
     .ft-col:nth-child(2) h3 { flex: 0 0 100%; }
     .ft-col:nth-child(2) a small { margin: 0; font-family: var(--display); font-weight: 800; font-size: max(11px, calc(15 * var(--u))); color: var(--text); }
     .ft-col:nth-child(2) a .lbl, .ft-col:nth-child(2) a > :not(small) { display: none; }
+    .ft-col.svcs { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: calc(18 * var(--u)); }
+    .ft-col.svcs h3 { flex: 0 0 100%; }
     .ft-base { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: calc(5 * var(--u)) calc(12 * var(--u)); margin-top: calc(12 * var(--u)); padding-top: calc(10 * var(--u)); line-height: 1.4; }
     .ft-base p { grid-column: 1 / -1; grid-row: 2; }
     .ft-top { grid-column: 2; grid-row: 1; }
@@ -959,12 +962,12 @@
   <div class="route">
     <small id="handle">What I handle</small>
     <div class="chips">
-      <span class="chip" data-s="setup"><span class="fill"></span><span class="pip"></span><span class="lbl">Company setup</span></span>
-      <span class="chip" data-s="pro"><span class="fill"></span><span class="pip"></span><span class="lbl">PRO &amp; visas</span></span>
-      <span class="chip" data-s="trans"><span class="fill"></span><span class="pip"></span><span class="lbl">Translation</span></span>
-      <span class="chip" data-s="interp"><span class="fill"></span><span class="pip"></span><span class="lbl">Interpreting</span></span>
-      <span class="chip" data-s="law"><span class="fill"></span><span class="pip"></span><span class="lbl">Lawyers</span></span>
-      <span class="chip" data-s="prop"><span class="fill"></span><span class="pip"></span><span class="lbl">Property</span></span>
+      <a class="chip" data-s="setup" href="/company-setup"><span class="fill"></span><span class="pip"></span><span class="lbl">Company setup</span></a>
+      <a class="chip" data-s="pro" href="/pro-visas"><span class="fill"></span><span class="pip"></span><span class="lbl">PRO &amp; visas</span></a>
+      <a class="chip" data-s="trans" href="/translation"><span class="fill"></span><span class="pip"></span><span class="lbl">Translation</span></a>
+      <a class="chip" data-s="interp" href="/interpreting"><span class="fill"></span><span class="pip"></span><span class="lbl">Interpreting</span></a>
+      <a class="chip" data-s="law" href="/lawyers"><span class="fill"></span><span class="pip"></span><span class="lbl">Lawyers</span></a>
+      <a class="chip" data-s="prop" href="/property"><span class="fill"></span><span class="pip"></span><span class="lbl">Property</span></a>
     </div>
   </div>
 
@@ -1086,6 +1089,13 @@
       <a href="https://www.instagram.com/languages_ninja/" target="_blank" rel="noopener" data-roll><small>Instagram</small><span class="lbl">@languages_ninja</span></a>
       <a href="https://www.tiktok.com/@languagesninja" target="_blank" rel="noopener" data-roll><small>TikTok</small><span class="lbl">@languagesninja</span></a>
       <a href="https://www.youtube.com/@Languagesninja" target="_blank" rel="noopener" data-roll><small>YouTube</small><span class="lbl">@Languagesninja</span></a></div>
+    <div class="ft-col svcs"><h3>Services</h3>
+      <a href="/company-setup" data-roll>Company setup</a>
+      <a href="/pro-visas" data-roll>PRO &amp; visas</a>
+      <a href="/translation" data-roll>Translation</a>
+      <a href="/interpreting" data-roll>Interpreting</a>
+      <a href="/lawyers" data-roll>Lawyers</a>
+      <a href="/property" data-roll>Property</a></div>
     <div class="ft-col pages"><h3>On this page</h3>
       <a href="#services" data-to="services" data-roll>Services</a>
       <a href="#about" data-to="about" data-roll>About</a>
