@@ -233,7 +233,7 @@ def build(d):
     d = rep(d, "<span>Send it in <bdi>English</bdi></span>", "<span>أرسلها باللغة <bdi>العربية</bdi></span>")
     d = rep(d, "<h3>Write</h3>", "<h3>راسلني</h3>")
     d = rep(d, '<small>WhatsApp</small><span class="lbl">+968 7273 8685</span>', '<small>واتساب</small><span class="lbl" dir="ltr">+968 7273 8685</span>')
-    d = rep(d, '<small>Email</small><span class="lbl">info@premiuminterpreter.com</span>', '<small>البريد الإلكتروني</small><span class="lbl" dir="ltr">info@premiuminterpreter.com</span>')
+    d = rep(d, '<small>Email</small><span class="lbl">Languagesninja@gmail.com</span>', '<small>البريد الإلكتروني</small><span class="lbl" dir="ltr">Languagesninja@gmail.com</span>')
     d = rep(d, "<h3>Follow</h3>", "<h3>تابعني</h3>")
     # the service pages are in English for now: the Arabic footer leaves that column out
     d, n = re.subn(r'    <div class="ft-col svcs">.*?</div>\n', "", d, flags=re.S)
